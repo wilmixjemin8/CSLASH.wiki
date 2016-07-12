@@ -3,13 +3,18 @@ Welcome to the CSLASH wiki!
 
 
 # CSLASH
-CSLASH(C/) is a High level programming language like C invented in JDollar  and  CDOLLAR by wilmix jemin j.
+=========
 
-It is Equivalent to C and C# and it is invented in year 2016. (Cslash)  is  invented  in CDollar technology.
+CSLASH(C/) is a High level programming language like C invented in JAS  by wilmix jemin j.
+
+It is Equivalent to C and C# and it is invented in year 2016. (Cslash)  is  invented  in JAS technology.
 
  It  is   most Advanced  than  CDollar  language.
 
-Advantages: ----------- 
+
+
+Advantages: 
+----------- 
 
 
 It is Equivalent to C/C++ and C#. 
@@ -79,7 +84,3 @@ b.PUT(2,444);
 %>
 
 ?>       
-
-
-
-
